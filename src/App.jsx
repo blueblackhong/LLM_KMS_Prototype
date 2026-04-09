@@ -3,6 +3,7 @@ import { DocumentProvider } from "./context/DocumentContext";
 import LibraryPage from "./pages/LibraryPage";
 import UploadPage from "./pages/UploadPage";
 import DetailPage from "./pages/DetailPage";
+import FloatingUploadButton from "./components/layout/FloatingUploadButton";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
           <Route path="/upload" element={<UploadPage />} />
           <Route path="/documents/:id" element={<DetailPage />} />
         </Routes>
+        <FloatingUploadButton />
       </BrowserRouter>
     </DocumentProvider>
   );

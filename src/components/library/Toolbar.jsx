@@ -25,10 +25,6 @@ export default function Toolbar({ activeFilters, onToggleFilter, sortBy, onSortC
 
   return (
     <div className="flex items-center gap-3 flex-wrap">
-      <Button onClick={() => navigate("/upload")} className="bg-blue-600 hover:bg-blue-700 text-white">
-        <Plus className="h-4 w-4 mr-1.5" /> 업로드
-      </Button>
-
       <div className="flex items-center gap-2 flex-wrap">
         {FILTERS.map((f) => (
           <button
