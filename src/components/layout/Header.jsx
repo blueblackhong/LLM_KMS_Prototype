@@ -7,9 +7,7 @@ export default function Header({ searchQuery, onSearchChange }) {
 
   return (
     <header className="bg-white border-b border-slate-200 px-6 py-3 flex items-center gap-4 sticky top-0 z-30">
-      <h1 className="text-lg font-semibold text-slate-900 whitespace-nowrap">
-        ESG Knowledge
-      </h1>
+      <img src="/logo.png" alt="K-ESGD" className="h-8 shrink-0" />
 
       <div className="flex-1 max-w-xl mx-auto relative">
         <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
