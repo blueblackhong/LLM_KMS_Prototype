@@ -1,0 +1,819 @@
+{
+  "categories": [
+    {
+      "id": "cat-env",
+      "name": "환경 (E)",
+      "children": [
+        { "id": "cat-env-climate", "name": "기후변화 대응" },
+        { "id": "cat-env-emission", "name": "온실가스 배출" },
+        { "id": "cat-env-energy", "name": "에너지 관리" },
+        { "id": "cat-env-waste", "name": "폐기물 관리" },
+        { "id": "cat-env-water", "name": "수자원 관리" }
+      ]
+    },
+    {
+      "id": "cat-soc",
+      "name": "사회 (S)",
+      "children": [
+        { "id": "cat-soc-hr", "name": "인권 및 노동" },
+        { "id": "cat-soc-safety", "name": "안전보건" },
+        { "id": "cat-soc-supply", "name": "공급망 관리" },
+        { "id": "cat-soc-community", "name": "지역사회" }
+      ]
+    },
+    {
+      "id": "cat-gov",
+      "name": "지배구조 (G)",
+      "children": [
+        { "id": "cat-gov-board", "name": "이사회 운영" },
+        { "id": "cat-gov-ethics", "name": "윤리경영" },
+        { "id": "cat-gov-risk", "name": "리스크 관리" }
+      ]
+    },
+    {
+      "id": "cat-std",
+      "name": "표준 및 평가 기준",
+      "children": [
+        { "id": "cat-std-gri", "name": "GRI" },
+        { "id": "cat-std-kcgs", "name": "KCGS" },
+        { "id": "cat-std-tcfd", "name": "TCFD" },
+        { "id": "cat-std-esrs", "name": "ESRS" },
+        { "id": "cat-std-iso", "name": "ISO" }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-001",
+      "title": "한화시스템 지속가능경영보고서 2024 초안 v3.docx",
+      "type": "docx",
+      "size_kb": 4820,
+      "tokens": 48500,
+      "category_id": "cat-env-climate",
+      "tags": ["지속가능경영", "ESG보고서", "2024", "초안"],
+      "status": "Active",
+      "version": "v3",
+      "uploaded_by": "김대리",
+      "uploaded_at": "2026-04-05",
+      "updated_at": "2026-04-05",
+      "summary": "한화시스템의 2024년 지속가능경영보고서 초안 3차 버전입니다. 환경, 사회, 지배구조 전 영역의 ESG 성과와 목표를 종합적으로 기술하고 있습니다. GRI Standards 및 TCFD 권고안에 기반하여 작성되었습니다.",
+      "keywords": ["지속가능경영", "ESG", "한화시스템", "보고서", "기후변화"],
+      "answerable_questions": [
+        "한화시스템의 2024년 온실가스 감축 목표는 무엇인가요?",
+        "2024년 ESG 경영 주요 성과는 무엇인가요?",
+        "한화시스템의 중대성 평가 결과 상위 이슈는 무엇인가요?"
+      ],
+      "concepts": [
+        { "id": "con-001", "name": "탄소중립", "relevance": 0.95 },
+        { "id": "con-002", "name": "온실가스 배출량", "relevance": 0.92 },
+        { "id": "con-005", "name": "중대성 평가", "relevance": 0.88 },
+        { "id": "con-010", "name": "이해관계자 참여", "relevance": 0.85 }
+      ],
+      "standards": [
+        { "name": "GRI", "code": "GRI 2-1~2-30" },
+        { "name": "TCFD", "code": "TCFD Recommendations" },
+        { "name": "KCGS", "code": "KCGS ESG 평가기준" }
+      ],
+      "related_documents": [
+        { "id": "doc-003", "relation": "SUPERSEDED_BY", "label": "2023년 보고서의 후속 버전" },
+        { "id": "doc-004", "relation": "REFERENCES", "label": "환경경영 정책 참조" },
+        { "id": "doc-002", "relation": "MAPPED_STANDARD", "label": "KCGS 평가기준 매핑" }
+      ]
+    },
+    {
+      "id": "doc-002",
+      "title": "KCGS 2024 ESG 평가기준서.pdf",
+      "type": "pdf",
+      "size_kb": 12400,
+      "tokens": 125000,
+      "category_id": "cat-std-kcgs",
+      "tags": ["KCGS", "평가기준", "2024", "ESG평가"],
+      "status": "Active",
+      "version": "v1",
+      "uploaded_by": "박과장",
+      "uploaded_at": "2026-03-15",
+      "updated_at": "2026-03-15",
+      "summary": "한국기업지배구조원(KCGS)의 2024년 ESG 평가기준서입니다. 환경, 사회, 지배구조 각 부문의 세부 평가 항목과 배점 기준을 상세히 기술하고 있습니다. 국내 기업 ESG 등급 산정의 핵심 기준 문서입니다.",
+      "keywords": ["KCGS", "ESG평가", "평가기준", "등급", "지배구조"],
+      "answerable_questions": [
+        "KCGS ESG 평가의 환경 부문 핵심 지표는 무엇인가요?",
+        "ESG 평가 등급 산정 방식은 어떻게 되나요?",
+        "2024년 KCGS 평가기준에서 변경된 항목은 무엇인가요?"
+      ],
+      "concepts": [
+        { "id": "con-005", "name": "중대성 평가", "relevance": 0.96 },
+        { "id": "con-020", "name": "ESG 등급", "relevance": 0.98 },
+        { "id": "con-021", "name": "ESG 공시", "relevance": 0.90 },
+        { "id": "con-010", "name": "이해관계자 참여", "relevance": 0.82 }
+      ],
+      "standards": [
+        { "name": "KCGS", "code": "KCGS 2024 전체" }
+      ],
+      "related_documents": [
+        { "id": "doc-001", "relation": "MAPPED_STANDARD", "label": "보고서에 평가기준 적용" },
+        { "id": "doc-010", "relation": "REFERENCES", "label": "GRI 기준과 교차 참조" }
+      ]
+    },
+    {
+      "id": "doc-003",
+      "title": "한화시스템 지속가능경영보고서 2023.pdf",
+      "type": "pdf",
+      "size_kb": 8900,
+      "tokens": 95000,
+      "category_id": "cat-env-climate",
+      "tags": ["지속가능경영", "ESG보고서", "2023", "최종본"],
+      "status": "Archived",
+      "version": "v1",
+      "uploaded_by": "이사원",
+      "uploaded_at": "2025-06-20",
+      "updated_at": "2025-06-20",
+      "summary": "한화시스템의 2023년 지속가능경영보고서 최종 발간본입니다. 2023년 한 해 동안의 ESG 경영 활동과 성과를 담고 있습니다. 현재는 2024년 보고서 초안(doc-001)으로 대체 진행 중입니다.",
+      "keywords": ["지속가능경영", "ESG", "한화시스템", "2023", "보고서"],
+      "answerable_questions": [
+        "한화시스템의 2023년 탄소배출량은 얼마인가요?",
+        "2023년 ESG 경영 목표 달성률은 어떻게 되나요?"
+      ],
+      "concepts": [
+        { "id": "con-001", "name": "탄소중립", "relevance": 0.90 },
+        { "id": "con-002", "name": "온실가스 배출량", "relevance": 0.88 },
+        { "id": "con-005", "name": "중대성 평가", "relevance": 0.85 }
+      ],
+      "standards": [
+        { "name": "GRI", "code": "GRI 2-1~2-30" },
+        { "name": "TCFD", "code": "TCFD Recommendations" }
+      ],
+      "related_documents": [
+        { "id": "doc-001", "relation": "VERSION_OF", "label": "2024 초안의 이전 버전" },
+        { "id": "doc-004", "relation": "REFERENCES", "label": "환경경영 정책 참조" }
+      ]
+    },
+    {
+      "id": "doc-004",
+      "title": "2024 환경경영 정책 v2.docx",
+      "type": "docx",
+      "size_kb": 780,
+      "tokens": 12000,
+      "category_id": "cat-env-climate",
+      "tags": ["환경경영", "정책", "2024", "기후변화"],
+      "status": "Active",
+      "version": "v2",
+      "uploaded_by": "김대리",
+      "uploaded_at": "2026-02-10",
+      "updated_at": "2026-02-10",
+      "summary": "한화시스템의 2024년 환경경영 정책 문서 2차 개정본입니다. 기후변화 대응, 에너지 효율화, 자원순환 등의 환경경영 방침과 세부 실행 계획을 포함합니다. 전사 환경목표 및 KPI가 수록되어 있습니다.",
+      "keywords": ["환경경영", "정책", "기후변화", "에너지", "자원순환"],
+      "answerable_questions": [
+        "한화시스템의 환경경영 기본 방침은 무엇인가요?",
+        "2024년 환경 관련 KPI는 무엇인가요?",
+        "에너지 효율화 목표는 어떻게 설정되었나요?"
+      ],
+      "concepts": [
+        { "id": "con-001", "name": "탄소중립", "relevance": 0.93 },
+        { "id": "con-003", "name": "에너지 효율", "relevance": 0.90 },
+        { "id": "con-004", "name": "자원순환", "relevance": 0.87 },
+        { "id": "con-006", "name": "환경경영시스템", "relevance": 0.95 }
+      ],
+      "standards": [
+        { "name": "ISO", "code": "ISO 14001" },
+        { "name": "GRI", "code": "GRI 302, 305, 306" }
+      ],
+      "related_documents": [
+        { "id": "doc-001", "relation": "REFERENCES", "label": "보고서에 정책 내용 반영" },
+        { "id": "doc-011", "relation": "REFERENCES", "label": "배출량 데이터 참조" },
+        { "id": "doc-013", "relation": "SAME_TOPIC", "label": "기후변화 관련 동일 주제" }
+      ]
+    },
+    {
+      "id": "doc-005",
+      "title": "이사회 운영규정 2024 개정본.docx",
+      "type": "docx",
+      "size_kb": 450,
+      "tokens": 8500,
+      "category_id": "cat-gov-board",
+      "tags": ["이사회", "운영규정", "지배구조", "2024"],
+      "status": "Active",
+      "version": "v1",
+      "uploaded_by": "박과장",
+      "uploaded_at": "2026-01-20",
+      "updated_at": "2026-01-20",
+      "summary": "한화시스템 이사회 운영규정의 2024년 개정본입니다. ESG 위원회 설치 및 운영, 이사회 내 다양성 확보 방안, 사외이사 독립성 강화 조항 등이 새롭게 반영되었습니다. 지배구조 개선의 핵심 근거 문서입니다.",
+      "keywords": ["이사회", "운영규정", "지배구조", "ESG위원회", "사외이사"],
+      "answerable_questions": [
+        "ESG 위원회의 구성과 역할은 무엇인가요?",
+        "이사회 다양성 확보를 위한 규정은 무엇인가요?",
+        "사외이사 독립성 요건은 어떻게 규정되어 있나요?"
+      ],
+      "concepts": [
+        { "id": "con-015", "name": "이사회 독립성", "relevance": 0.96 },
+        { "id": "con-016", "name": "ESG 위원회", "relevance": 0.94 },
+        { "id": "con-017", "name": "이사회 다양성", "relevance": 0.91 }
+      ],
+      "standards": [
+        { "name": "KCGS", "code": "KCGS 지배구조 G1~G5" },
+        { "name": "GRI", "code": "GRI 2-9~2-21" }
+      ],
+      "related_documents": [
+        { "id": "doc-012", "relation": "REFERENCES", "label": "윤리경영 규범 참조" },
+        { "id": "doc-014", "relation": "SAME_TOPIC", "label": "지배구조 리스크 관련" }
+      ]
+    },
+    {
+      "id": "doc-006",
+      "title": "TCFD 기후리스크 분석 보고서 2024.pdf",
+      "type": "pdf",
+      "size_kb": 6200,
+      "tokens": 62000,
+      "category_id": "cat-std-tcfd",
+      "tags": ["TCFD", "기후리스크", "시나리오분석", "2024"],
+      "status": "Active",
+      "version": "v1",
+      "uploaded_by": "최팀장",
+      "uploaded_at": "2026-03-20",
+      "updated_at": "2026-03-20",
+      "summary": "TCFD 권고안에 따른 한화시스템의 기후 관련 리스크 및 기회 분석 보고서입니다. 물리적 리스크와 전환 리스크를 시나리오별(1.5도, 2도, 4도)로 분석하고, 재무적 영향을 정량화하였습니다. 이사회 및 경영진의 기후 거버넌스 체계도 포함합니다.",
+      "keywords": ["TCFD", "기후리스크", "시나리오분석", "물리적리스크", "전환리스크"],
+      "answerable_questions": [
+        "한화시스템의 주요 기후 관련 리스크는 무엇인가요?",
+        "1.5도 시나리오에서의 재무적 영향은 어떻게 되나요?",
+        "기후리스크에 대한 이사회 감독 체계는 어떻게 구성되어 있나요?"
+      ],
+      "concepts": [
+        { "id": "con-007", "name": "기후리스크", "relevance": 0.98 },
+        { "id": "con-008", "name": "시나리오 분석", "relevance": 0.96 },
+        { "id": "con-001", "name": "탄소중립", "relevance": 0.85 },
+        { "id": "con-009", "name": "전환리스크", "relevance": 0.93 }
+      ],
+      "standards": [
+        { "name": "TCFD", "code": "TCFD 거버넌스, 전략, 리스크관리, 지표·목표" },
+        { "name": "GRI", "code": "GRI 201-2" }
+      ],
+      "related_documents": [
+        { "id": "doc-001", "relation": "REFERENCES", "label": "보고서에 기후리스크 분석 반영" },
+        { "id": "doc-014", "relation": "SAME_TOPIC", "label": "리스크 매트릭스와 연계" },
+        { "id": "doc-013", "relation": "SAME_TOPIC", "label": "CDP 응답과 기후 데이터 공유" }
+      ]
+    },
+    {
+      "id": "doc-007",
+      "title": "공급망 ESG 실사 가이드라인.pdf",
+      "type": "pdf",
+      "size_kb": 3400,
+      "tokens": 34000,
+      "category_id": "cat-soc-supply",
+      "tags": ["공급망", "ESG실사", "가이드라인", "공급업체"],
+      "status": "Active",
+      "version": "v1",
+      "uploaded_by": "최팀장",
+      "uploaded_at": "2026-02-28",
+      "updated_at": "2026-02-28",
+      "summary": "한화시스템의 공급망 ESG 실사 가이드라인입니다. EU 공급망 실사지침(CSDDD) 및 독일 공급망 실사법을 참고하여 작성되었습니다. 공급업체 ESG 평가 체크리스트, 실사 절차, 시정조치 프로세스를 포함합니다.",
+      "keywords": ["공급망", "ESG실사", "CSDDD", "공급업체평가", "실사지침"],
+      "answerable_questions": [
+        "공급업체 ESG 평가 기준은 무엇인가요?",
+        "ESG 실사 절차는 어떤 단계로 진행되나요?",
+        "시정조치 요구 시 프로세스는 어떻게 되나요?"
+      ],
+      "concepts": [
+        { "id": "con-011", "name": "공급망 실사", "relevance": 0.97 },
+        { "id": "con-012", "name": "공급업체 ESG 평가", "relevance": 0.95 },
+        { "id": "con-013", "name": "인권 실사", "relevance": 0.88 }
+      ],
+      "standards": [
+        { "name": "GRI", "code": "GRI 308, 414" },
+        { "name": "ISO", "code": "ISO 20400" }
+      ],
+      "related_documents": [
+        { "id": "doc-008", "relation": "REFERENCES", "label": "인권영향평가 결과 참조" },
+        { "id": "doc-001", "relation": "REFERENCES", "label": "보고서 공급망 섹션에 반영" }
+      ]
+    },
+    {
+      "id": "doc-008",
+      "title": "인권영향평가 결과서 2024.docx",
+      "type": "docx",
+      "size_kb": 1850,
+      "tokens": 22000,
+      "category_id": "cat-soc-hr",
+      "tags": ["인권", "영향평가", "노동", "2024"],
+      "status": "Active",
+      "version": "v1",
+      "uploaded_by": "이사원",
+      "uploaded_at": "2026-03-10",
+      "updated_at": "2026-03-10",
+      "summary": "한화시스템 및 주요 사업장에 대한 인권영향평가 결과서입니다. UN 기업과 인권 이행원칙(UNGPs)에 기반하여 인권 리스크를 식별하고 완화 방안을 수립하였습니다. 근로자 인권, 지역사회 영향, 공급망 인권 이슈를 포괄합니다.",
+      "keywords": ["인권영향평가", "UNGPs", "노동인권", "인권리스크", "완화방안"],
+      "answerable_questions": [
+        "주요 인권 리스크 항목은 무엇인가요?",
+        "인권 리스크 완화를 위한 조치는 무엇인가요?",
+        "공급망 내 인권 이슈 현황은 어떠한가요?"
+      ],
+      "concepts": [
+        { "id": "con-013", "name": "인권 실사", "relevance": 0.97 },
+        { "id": "con-014", "name": "노동권 보장", "relevance": 0.93 },
+        { "id": "con-011", "name": "공급망 실사", "relevance": 0.80 }
+      ],
+      "standards": [
+        { "name": "GRI", "code": "GRI 407, 408, 409, 412" },
+        { "name": "ISO", "code": "ISO 26000" }
+      ],
+      "related_documents": [
+        { "id": "doc-007", "relation": "REFERENCES", "label": "공급망 실사 가이드라인 참조" },
+        { "id": "doc-009", "relation": "SAME_TOPIC", "label": "안전보건 관련 노동 이슈 연계" },
+        { "id": "doc-001", "relation": "REFERENCES", "label": "보고서 사회 섹션에 결과 반영" }
+      ]
+    },
+    {
+      "id": "doc-009",
+      "title": "안전보건 중장기 로드맵 2024-2028.pptx",
+      "type": "pptx",
+      "size_kb": 5600,
+      "tokens": 18000,
+      "category_id": "cat-soc-safety",
+      "tags": ["안전보건", "로드맵", "중장기계획", "중대재해"],
+      "status": "Active",
+      "version": "v1",
+      "uploaded_by": "최팀장",
+      "uploaded_at": "2026-01-15",
+      "updated_at": "2026-01-15",
+      "summary": "한화시스템의 2024~2028년 안전보건 중장기 로드맵입니다. 중대재해처벌법 대응 체계, 안전문화 정착 단계별 계획, 안전보건 투자 계획을 담고 있습니다. 연도별 목표와 핵심 성과지표(KPI)가 설정되어 있습니다.",
+      "keywords": ["안전보건", "중대재해", "로드맵", "안전문화", "산업안전"],
+      "answerable_questions": [
+        "안전보건 로드맵의 핵심 KPI는 무엇인가요?",
+        "중대재해 예방을 위한 주요 전략은 무엇인가요?",
+        "연도별 안전보건 투자 계획은 어떻게 되나요?"
+      ],
+      "concepts": [
+        { "id": "con-018", "name": "산업안전보건", "relevance": 0.97 },
+        { "id": "con-019", "name": "중대재해 예방", "relevance": 0.95 },
+        { "id": "con-014", "name": "노동권 보장", "relevance": 0.78 }
+      ],
+      "standards": [
+        { "name": "GRI", "code": "GRI 403" },
+        { "name": "ISO", "code": "ISO 45001" }
+      ],
+      "related_documents": [
+        { "id": "doc-008", "relation": "SAME_TOPIC", "label": "인권/노동 이슈와 연계" },
+        { "id": "doc-001", "relation": "REFERENCES", "label": "보고서 안전보건 섹션에 반영" }
+      ]
+    },
+    {
+      "id": "doc-010",
+      "title": "GRI Standards 2021 한국어 요약본.pdf",
+      "type": "pdf",
+      "size_kb": 9800,
+      "tokens": 110000,
+      "category_id": "cat-std-gri",
+      "tags": ["GRI", "표준", "2021", "한국어", "요약"],
+      "status": "Active",
+      "version": "v1",
+      "uploaded_by": "박과장",
+      "uploaded_at": "2025-12-01",
+      "updated_at": "2025-12-01",
+      "summary": "GRI Standards 2021 개정판의 한국어 요약본입니다. GRI Universal Standards(GRI 1~3) 및 주요 Topic Standards의 핵심 요구사항을 정리하였습니다. ESG 보고서 작성 시 GRI 대응표 작성의 기본 참조 문서입니다.",
+      "keywords": ["GRI", "표준", "보고기준", "GRI대응표", "지속가능보고"],
+      "answerable_questions": [
+        "GRI 2021 개정판의 주요 변경 사항은 무엇인가요?",
+        "GRI Universal Standards의 구성은 어떻게 되나요?",
+        "GRI 대응표 작성 시 필수 공시 항목은 무엇인가요?"
+      ],
+      "concepts": [
+        { "id": "con-021", "name": "ESG 공시", "relevance": 0.96 },
+        { "id": "con-005", "name": "중대성 평가", "relevance": 0.93 },
+        { "id": "con-022", "name": "GRI 대응표", "relevance": 0.98 },
+        { "id": "con-010", "name": "이해관계자 참여", "relevance": 0.88 }
+      ],
+      "standards": [
+        { "name": "GRI", "code": "GRI 1, 2, 3 (Universal Standards)" }
+      ],
+      "related_documents": [
+        { "id": "doc-002", "relation": "REFERENCES", "label": "KCGS 기준과 교차 참조" },
+        { "id": "doc-001", "relation": "MAPPED_STANDARD", "label": "보고서 GRI 대응표 근거" },
+        { "id": "doc-015", "relation": "SAME_TOPIC", "label": "ESRS 가이드와 표준 비교" }
+      ]
+    },
+    {
+      "id": "doc-011",
+      "title": "온실가스 배출량 산정 데이터 2024.xlsx",
+      "type": "xlsx",
+      "size_kb": 2300,
+      "tokens": 15000,
+      "category_id": "cat-env-emission",
+      "tags": ["온실가스", "배출량", "Scope1", "Scope2", "데이터"],
+      "status": "Active",
+      "version": "v1",
+      "uploaded_by": "김대리",
+      "uploaded_at": "2026-03-25",
+      "updated_at": "2026-03-25",
+      "summary": "한화시스템의 2024년 사업장별 온실가스 배출량 산정 데이터입니다. Scope 1(직접배출), Scope 2(간접배출), Scope 3(가치사슬 배출) 데이터를 월별로 집계하였습니다. GHG Protocol에 따른 산정 방법론이 적용되었습니다.",
+      "keywords": ["온실가스", "배출량", "Scope1", "Scope2", "Scope3", "GHG Protocol"],
+      "answerable_questions": [
+        "2024년 총 온실가스 배출량은 얼마인가요?",
+        "Scope 1, 2, 3 배출량 비중은 어떻게 되나요?",
+        "전년 대비 배출량 증감 추이는 어떠한가요?"
+      ],
+      "concepts": [
+        { "id": "con-002", "name": "온실가스 배출량", "relevance": 0.99 },
+        { "id": "con-023", "name": "Scope 3 배출", "relevance": 0.92 },
+        { "id": "con-001", "name": "탄소중립", "relevance": 0.85 },
+        { "id": "con-024", "name": "GHG Protocol", "relevance": 0.95 }
+      ],
+      "standards": [
+        { "name": "GRI", "code": "GRI 305-1~305-5" },
+        { "name": "ISO", "code": "ISO 14064" }
+      ],
+      "related_documents": [
+        { "id": "doc-004", "relation": "REFERENCES", "label": "환경경영 정책 목표치 근거" },
+        { "id": "doc-001", "relation": "REFERENCES", "label": "보고서 배출량 데이터 출처" },
+        { "id": "doc-013", "relation": "SAME_TOPIC", "label": "CDP 응답 배출량 데이터 공유" }
+      ]
+    },
+    {
+      "id": "doc-012",
+      "title": "윤리경영 실천 규범.docx",
+      "type": "docx",
+      "size_kb": 620,
+      "tokens": 9500,
+      "category_id": "cat-gov-ethics",
+      "tags": ["윤리경영", "행동규범", "반부패", "컴플라이언스"],
+      "status": "Active",
+      "version": "v2",
+      "uploaded_by": "박과장",
+      "uploaded_at": "2026-02-05",
+      "updated_at": "2026-02-05",
+      "summary": "한화시스템의 윤리경영 실천 규범 2차 개정본입니다. 임직원 행동강령, 반부패·뇌물방지 정책, 내부신고 제도(윤리헬프라인), 이해충돌 방지 규정을 포함합니다. 전 임직원 대상 윤리경영 교육의 기본 교재로 활용됩니다.",
+      "keywords": ["윤리경영", "행동강령", "반부패", "내부신고", "이해충돌"],
+      "answerable_questions": [
+        "한화시스템의 반부패 정책 주요 내용은 무엇인가요?",
+        "윤리헬프라인 신고 절차는 어떻게 되나요?",
+        "이해충돌 방지를 위한 규정은 무엇인가요?"
+      ],
+      "concepts": [
+        { "id": "con-025", "name": "반부패·반뇌물", "relevance": 0.96 },
+        { "id": "con-026", "name": "윤리경영", "relevance": 0.98 },
+        { "id": "con-027", "name": "내부신고제도", "relevance": 0.90 }
+      ],
+      "standards": [
+        { "name": "GRI", "code": "GRI 205, 206" },
+        { "name": "ISO", "code": "ISO 37001" }
+      ],
+      "related_documents": [
+        { "id": "doc-005", "relation": "REFERENCES", "label": "이사회 운영규정과 연계" },
+        { "id": "doc-001", "relation": "REFERENCES", "label": "보고서 윤리경영 섹션에 반영" }
+      ]
+    },
+    {
+      "id": "doc-013",
+      "title": "CDP 기후변화 질의서 응답안 2024.docx",
+      "type": "docx",
+      "size_kb": 3100,
+      "tokens": 38000,
+      "category_id": "cat-env-climate",
+      "tags": ["CDP", "기후변화", "질의서", "2024", "공시"],
+      "status": "Active",
+      "version": "v1",
+      "uploaded_by": "김대리",
+      "uploaded_at": "2026-04-01",
+      "updated_at": "2026-04-01",
+      "summary": "한화시스템의 2024년 CDP 기후변화 질의서 응답 초안입니다. 거버넌스, 리스크·기회, 사업전략, 목표·성과 등 CDP 전 섹션에 대한 응답을 작성하였습니다. TCFD 권고안과의 정합성을 확보하여 작성되었습니다.",
+      "keywords": ["CDP", "기후변화", "질의서", "탄소공시", "기후거버넌스"],
+      "answerable_questions": [
+        "CDP 응답에서 보고한 탄소감축 목표는 무엇인가요?",
+        "기후변화 관련 사업 기회는 무엇으로 식별되었나요?",
+        "CDP 등급 향상을 위한 개선 사항은 무엇인가요?"
+      ],
+      "concepts": [
+        { "id": "con-001", "name": "탄소중립", "relevance": 0.92 },
+        { "id": "con-007", "name": "기후리스크", "relevance": 0.89 },
+        { "id": "con-002", "name": "온실가스 배출량", "relevance": 0.90 },
+        { "id": "con-021", "name": "ESG 공시", "relevance": 0.86 }
+      ],
+      "standards": [
+        { "name": "TCFD", "code": "TCFD Recommendations" },
+        { "name": "GRI", "code": "GRI 305" }
+      ],
+      "related_documents": [
+        { "id": "doc-006", "relation": "REFERENCES", "label": "TCFD 기후리스크 분석 참조" },
+        { "id": "doc-011", "relation": "SAME_TOPIC", "label": "배출량 데이터 공유" },
+        { "id": "doc-004", "relation": "SAME_TOPIC", "label": "환경경영 정책과 동일 주제" }
+      ]
+    },
+    {
+      "id": "doc-014",
+      "title": "ESG 리스크 매트릭스.xlsx",
+      "type": "xlsx",
+      "size_kb": 980,
+      "tokens": 8000,
+      "category_id": "cat-gov-risk",
+      "tags": ["리스크", "매트릭스", "ESG리스크", "영향도", "발생가능성"],
+      "status": "Active",
+      "version": "v1",
+      "uploaded_by": "최팀장",
+      "uploaded_at": "2026-03-05",
+      "updated_at": "2026-03-05",
+      "summary": "한화시스템의 ESG 리스크 매트릭스입니다. 환경, 사회, 지배구조 각 영역의 주요 리스크를 식별하고, 발생가능성과 영향도를 기준으로 등급을 산정하였습니다. 리스크별 대응 전략과 담당 부서가 지정되어 있습니다.",
+      "keywords": ["ESG리스크", "리스크매트릭스", "영향도", "발생가능성", "리스크관리"],
+      "answerable_questions": [
+        "가장 높은 등급의 ESG 리스크는 무엇인가요?",
+        "환경 부문 주요 리스크 항목은 무엇인가요?",
+        "리스크별 대응 전략은 어떻게 수립되어 있나요?"
+      ],
+      "concepts": [
+        { "id": "con-028", "name": "ESG 리스크 관리", "relevance": 0.98 },
+        { "id": "con-007", "name": "기후리스크", "relevance": 0.85 },
+        { "id": "con-029", "name": "컴플라이언스", "relevance": 0.82 }
+      ],
+      "standards": [
+        { "name": "ISO", "code": "ISO 31000" },
+        { "name": "KCGS", "code": "KCGS 지배구조 G4" }
+      ],
+      "related_documents": [
+        { "id": "doc-006", "relation": "SAME_TOPIC", "label": "기후리스크 분석과 연계" },
+        { "id": "doc-005", "relation": "REFERENCES", "label": "이사회 리스크 감독 규정 참조" },
+        { "id": "doc-001", "relation": "REFERENCES", "label": "보고서 리스크 관리 섹션에 반영" }
+      ]
+    },
+    {
+      "id": "doc-015",
+      "title": "ESRS 적용 가이드 (E1-E5).pdf",
+      "type": "pdf",
+      "size_kb": 7500,
+      "tokens": 85000,
+      "category_id": "cat-std-esrs",
+      "tags": ["ESRS", "EU", "환경기준", "CSRD", "유럽공시"],
+      "status": "Active",
+      "version": "v1",
+      "uploaded_by": "박과장",
+      "uploaded_at": "2026-02-20",
+      "updated_at": "2026-02-20",
+      "summary": "EU 지속가능성 보고기준(ESRS)의 환경 부문(E1~E5) 적용 가이드입니다. ESRS E1(기후변화), E2(오염), E3(수자원·해양자원), E4(생물다양성), E5(자원순환)의 공시 요구사항과 적용 방법을 한국 기업 관점에서 해설하였습니다.",
+      "keywords": ["ESRS", "CSRD", "EU공시기준", "환경공시", "이중중대성"],
+      "answerable_questions": [
+        "ESRS E1의 주요 공시 요구사항은 무엇인가요?",
+        "ESRS와 GRI Standards의 차이점은 무엇인가요?",
+        "한국 기업의 ESRS 적용 시 고려사항은 무엇인가요?"
+      ],
+      "concepts": [
+        { "id": "con-021", "name": "ESG 공시", "relevance": 0.97 },
+        { "id": "con-030", "name": "이중중대성", "relevance": 0.95 },
+        { "id": "con-001", "name": "탄소중립", "relevance": 0.82 },
+        { "id": "con-004", "name": "자원순환", "relevance": 0.80 }
+      ],
+      "standards": [
+        { "name": "ESRS", "code": "ESRS E1~E5" },
+        { "name": "GRI", "code": "GRI 301~306 (교차참조)" }
+      ],
+      "related_documents": [
+        { "id": "doc-010", "relation": "SAME_TOPIC", "label": "GRI Standards와 비교" },
+        { "id": "doc-002", "relation": "REFERENCES", "label": "KCGS 기준과 교차 검토" },
+        { "id": "doc-001", "relation": "MAPPED_STANDARD", "label": "보고서에 ESRS 매핑 시도" }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "con-001",
+      "name": "탄소중립",
+      "description": "조직의 온실가스 순배출량을 제로(0)로 만드는 것을 목표로 하는 전략. 배출 감축과 잔여 배출량 상쇄를 포함합니다.",
+      "aliases": ["넷제로", "Net Zero", "탄소제로", "Carbon Neutrality"],
+      "standards_mapped": ["GRI 305", "TCFD Strategy", "ESRS E1"],
+      "document_count": 6
+    },
+    {
+      "id": "con-002",
+      "name": "온실가스 배출량",
+      "description": "사업 활동으로 인해 대기 중으로 배출되는 온실가스의 총량. Scope 1(직접), Scope 2(간접), Scope 3(가치사슬)으로 구분합니다.",
+      "aliases": ["GHG 배출", "탄소배출", "배출량", "Carbon Emissions"],
+      "standards_mapped": ["GRI 305-1~305-5", "ISO 14064", "ESRS E1-6"],
+      "document_count": 4
+    },
+    {
+      "id": "con-003",
+      "name": "에너지 효율",
+      "description": "동일한 산출물을 생산하기 위해 투입되는 에너지를 최소화하는 것. 에너지 원단위 개선, 재생에너지 전환 등을 포함합니다.",
+      "aliases": ["에너지 절감", "Energy Efficiency", "에너지 원단위"],
+      "standards_mapped": ["GRI 302", "ISO 50001", "ESRS E1-5"],
+      "document_count": 1
+    },
+    {
+      "id": "con-004",
+      "name": "자원순환",
+      "description": "폐기물 최소화 및 재활용·재사용을 통해 자원의 순환 이용을 극대화하는 경영 활동. 순환경제 개념을 기업 차원에서 실천합니다.",
+      "aliases": ["순환경제", "Circular Economy", "폐기물 재활용", "자원재활용"],
+      "standards_mapped": ["GRI 306", "ESRS E5", "ISO 14001"],
+      "document_count": 2
+    },
+    {
+      "id": "con-005",
+      "name": "중대성 평가",
+      "description": "이해관계자와 비즈니스에 가장 중요한 ESG 이슈를 식별하고 우선순위를 결정하는 프로세스. 이중중대성 개념이 최근 도입되고 있습니다.",
+      "aliases": ["Materiality Assessment", "이중중대성", "중요성 평가"],
+      "standards_mapped": ["GRI 3-1~3-3", "ESRS 1", "KCGS"],
+      "document_count": 4
+    },
+    {
+      "id": "con-006",
+      "name": "환경경영시스템",
+      "description": "조직의 환경 성과를 체계적으로 관리하기 위한 경영시스템. ISO 14001 인증을 기반으로 PDCA 사이클을 운영합니다.",
+      "aliases": ["EMS", "Environmental Management System", "환경경영"],
+      "standards_mapped": ["ISO 14001", "GRI 2-23"],
+      "document_count": 1
+    },
+    {
+      "id": "con-007",
+      "name": "기후리스크",
+      "description": "기후변화로 인해 조직이 직면하는 물리적 리스크(극단적 기상현상, 만성적 변화)와 전환 리스크(정책, 기술, 시장, 평판)를 의미합니다.",
+      "aliases": ["Climate Risk", "기후변화 리스크", "기후위험"],
+      "standards_mapped": ["TCFD Risk Management", "ESRS E1-9", "GRI 201-2"],
+      "document_count": 4
+    },
+    {
+      "id": "con-008",
+      "name": "시나리오 분석",
+      "description": "다양한 기후 시나리오(1.5도, 2도, 4도 등)에 따른 사업 영향을 분석하는 TCFD 권고 방법론. 전략적 회복력(resilience)을 평가합니다.",
+      "aliases": ["Scenario Analysis", "기후 시나리오", "TCFD 시나리오"],
+      "standards_mapped": ["TCFD Strategy b)", "ESRS E1-AR"],
+      "document_count": 1
+    },
+    {
+      "id": "con-009",
+      "name": "전환리스크",
+      "description": "저탄소 경제로의 전환 과정에서 발생하는 정책·법규, 기술, 시장, 평판 관련 리스크. 탄소세, 배출권거래제 등이 대표적입니다.",
+      "aliases": ["Transition Risk", "전환위험", "정책리스크"],
+      "standards_mapped": ["TCFD Risk Management", "ESRS E1"],
+      "document_count": 1
+    },
+    {
+      "id": "con-010",
+      "name": "이해관계자 참여",
+      "description": "ESG 경영의 핵심 주체인 이해관계자(주주, 임직원, 고객, 지역사회 등)와의 소통 및 참여 프로세스를 의미합니다.",
+      "aliases": ["Stakeholder Engagement", "이해관계자 소통", "이해관계자 관리"],
+      "standards_mapped": ["GRI 2-29", "AA1000SES", "KCGS"],
+      "document_count": 3
+    },
+    {
+      "id": "con-011",
+      "name": "공급망 실사",
+      "description": "공급망 내 ESG 리스크(인권침해, 환경파괴 등)를 식별·예방·완화하기 위한 실사 프로세스. EU CSDDD 등 법규 준수가 핵심입니다.",
+      "aliases": ["Supply Chain Due Diligence", "공급망 ESG", "CSDDD"],
+      "standards_mapped": ["GRI 308, 414", "ISO 20400", "ESRS S2"],
+      "document_count": 2
+    },
+    {
+      "id": "con-012",
+      "name": "공급업체 ESG 평가",
+      "description": "공급업체의 ESG 수준을 체계적으로 평가하는 프로세스. 환경, 노동인권, 윤리경영, 안전보건 항목으로 평가하여 등급을 부여합니다.",
+      "aliases": ["Supplier ESG Assessment", "공급업체 평가", "협력사 ESG 평가"],
+      "standards_mapped": ["GRI 308-1, 414-1", "ISO 20400"],
+      "document_count": 1
+    },
+    {
+      "id": "con-013",
+      "name": "인권 실사",
+      "description": "사업 활동 및 공급망에서 발생할 수 있는 인권 침해를 식별·예방·완화하는 절차. UN 기업과 인권 이행원칙(UNGPs)을 기반으로 합니다.",
+      "aliases": ["Human Rights Due Diligence", "인권영향평가", "HRDD"],
+      "standards_mapped": ["GRI 412", "UNGPs", "ESRS S1"],
+      "document_count": 2
+    },
+    {
+      "id": "con-014",
+      "name": "노동권 보장",
+      "description": "결사의 자유, 단체교섭권, 강제노동 금지, 아동노동 금지 등 국제 노동 기준에 따른 근로자 기본권 보장을 의미합니다.",
+      "aliases": ["Labor Rights", "노동인권", "근로자 권리"],
+      "standards_mapped": ["GRI 407, 408, 409", "ILO Core Conventions", "ESRS S1"],
+      "document_count": 2
+    },
+    {
+      "id": "con-015",
+      "name": "이사회 독립성",
+      "description": "이사회가 경영진으로부터 독립적으로 의사결정을 할 수 있는 구조적·실질적 장치. 사외이사 비율, 대표이사 의장 분리 등을 포함합니다.",
+      "aliases": ["Board Independence", "이사회 독립", "사외이사 독립성"],
+      "standards_mapped": ["GRI 2-9~2-12", "KCGS G1", "ESRS G1"],
+      "document_count": 1
+    },
+    {
+      "id": "con-016",
+      "name": "ESG 위원회",
+      "description": "이사회 산하에 설치되어 ESG 전략·정책·리스크를 심의·의결하는 위원회. ESG 거버넌스의 최상위 의사결정 기구입니다.",
+      "aliases": ["ESG Committee", "지속가능경영위원회", "ESG 소위원회"],
+      "standards_mapped": ["GRI 2-12~2-14", "KCGS G2", "TCFD Governance"],
+      "document_count": 1
+    },
+    {
+      "id": "con-017",
+      "name": "이사회 다양성",
+      "description": "이사회 구성에서 성별, 연령, 전문성, 배경 등의 다양성을 확보하는 것. 의사결정의 균형성과 기업가치 제고에 기여합니다.",
+      "aliases": ["Board Diversity", "이사회 구성 다양성"],
+      "standards_mapped": ["GRI 405-1", "KCGS G1-3"],
+      "document_count": 1
+    },
+    {
+      "id": "con-018",
+      "name": "산업안전보건",
+      "description": "사업장 내 근로자의 안전과 건강을 보호하기 위한 관리 체계. 산업안전보건법, 중대재해처벌법 등 법규 준수가 필수적입니다.",
+      "aliases": ["Occupational Health and Safety", "OHS", "산업안전"],
+      "standards_mapped": ["GRI 403", "ISO 45001", "ESRS S1-14"],
+      "document_count": 1
+    },
+    {
+      "id": "con-019",
+      "name": "중대재해 예방",
+      "description": "사업장에서 발생할 수 있는 사망 등 중대재해를 사전에 예방하기 위한 체계적 관리 활동. 중대재해처벌법 대응을 포함합니다.",
+      "aliases": ["Serious Accident Prevention", "중대재해처벌법 대응", "안전사고 예방"],
+      "standards_mapped": ["GRI 403-9, 403-10", "ISO 45001"],
+      "document_count": 1
+    },
+    {
+      "id": "con-020",
+      "name": "ESG 등급",
+      "description": "KCGS, MSCI, S&P Global 등 평가기관이 기업의 ESG 수준을 종합적으로 평가하여 부여하는 등급. 투자 의사결정의 핵심 지표입니다.",
+      "aliases": ["ESG Rating", "ESG 평가등급", "ESG 스코어"],
+      "standards_mapped": ["KCGS 평가기준", "MSCI ESG Rating"],
+      "document_count": 1
+    },
+    {
+      "id": "con-021",
+      "name": "ESG 공시",
+      "description": "기업의 ESG 성과와 전략을 이해관계자에게 투명하게 보고하는 것. 지속가능성보고서, CDP 응답, 사업보고서 ESG 섹션 등 다양한 형태로 이루어집니다.",
+      "aliases": ["ESG Disclosure", "비재무 공시", "지속가능성 보고"],
+      "standards_mapped": ["GRI 2-3", "ESRS 1", "KCGS"],
+      "document_count": 4
+    },
+    {
+      "id": "con-022",
+      "name": "GRI 대응표",
+      "description": "지속가능경영보고서가 GRI Standards의 어떤 항목에 대응하는지를 표 형식으로 정리한 것. 보고서의 GRI 준수 여부를 확인할 수 있습니다.",
+      "aliases": ["GRI Content Index", "GRI 색인", "GRI 인덱스"],
+      "standards_mapped": ["GRI 1-Section 8"],
+      "document_count": 1
+    },
+    {
+      "id": "con-023",
+      "name": "Scope 3 배출",
+      "description": "기업의 가치사슬(공급망, 제품 사용, 출장, 통근 등)에서 발생하는 간접 온실가스 배출. 전체 배출량의 대부분을 차지하는 경우가 많습니다.",
+      "aliases": ["Scope 3 Emissions", "가치사슬 배출", "간접배출(기타)"],
+      "standards_mapped": ["GRI 305-3", "GHG Protocol Scope 3", "ESRS E1-6"],
+      "document_count": 1
+    },
+    {
+      "id": "con-024",
+      "name": "GHG Protocol",
+      "description": "온실가스 배출량 산정 및 보고에 관한 국제 표준 프로토콜. Corporate Standard, Scope 3 Standard 등으로 구성됩니다.",
+      "aliases": ["온실가스 프로토콜", "GHG 프로토콜", "Greenhouse Gas Protocol"],
+      "standards_mapped": ["GHG Protocol Corporate Standard", "ISO 14064"],
+      "document_count": 1
+    },
+    {
+      "id": "con-025",
+      "name": "반부패·반뇌물",
+      "description": "부패 행위와 뇌물 수수를 방지하기 위한 정책, 제도, 교육 등의 종합적 관리 체계. 국내외 반부패 법규 준수를 포함합니다.",
+      "aliases": ["Anti-corruption", "반부패", "뇌물방지", "Anti-bribery"],
+      "standards_mapped": ["GRI 205", "ISO 37001", "ESRS G1-4"],
+      "document_count": 1
+    },
+    {
+      "id": "con-026",
+      "name": "윤리경영",
+      "description": "법규 준수를 넘어 윤리적 가치에 기반한 기업 경영 활동. 행동강령, 윤리교육, 내부신고 제도 등을 통해 실현됩니다.",
+      "aliases": ["Business Ethics", "윤리 경영", "기업윤리"],
+      "standards_mapped": ["GRI 2-23~2-26", "KCGS G5", "ESRS G1"],
+      "document_count": 1
+    },
+    {
+      "id": "con-027",
+      "name": "내부신고제도",
+      "description": "임직원이 비윤리적 행위나 법규 위반 사항을 익명으로 신고할 수 있는 제도. 신고자 보호와 보복 금지가 핵심 요소입니다.",
+      "aliases": ["Whistleblowing", "내부고발", "윤리헬프라인", "제보제도"],
+      "standards_mapped": ["GRI 2-26", "ESRS G1-1"],
+      "document_count": 1
+    },
+    {
+      "id": "con-028",
+      "name": "ESG 리스크 관리",
+      "description": "ESG 관련 리스크를 체계적으로 식별·평가·모니터링·대응하는 관리 프로세스. 전사 리스크 관리(ERM) 체계와 통합하여 운영합니다.",
+      "aliases": ["ESG Risk Management", "ESG 위험관리", "비재무 리스크 관리"],
+      "standards_mapped": ["ISO 31000", "TCFD Risk Management", "KCGS G4"],
+      "document_count": 1
+    },
+    {
+      "id": "con-029",
+      "name": "컴플라이언스",
+      "description": "기업이 관련 법규, 규정, 내부 정책을 준수하도록 하는 관리 체계. ESG 관련 법규(환경법, 중대재해처벌법 등) 준수를 포함합니다.",
+      "aliases": ["Compliance", "법규 준수", "준법경영", "규정 준수"],
+      "standards_mapped": ["ISO 37301", "GRI 2-27", "KCGS G5"],
+      "document_count": 1
+    },
+    {
+      "id": "con-030",
+      "name": "이중중대성",
+      "description": "재무적 중대성(기업에 대한 영향)과 영향 중대성(사회·환경에 대한 영향)을 모두 고려하는 중대성 평가 방법론. ESRS의 핵심 개념입니다.",
+      "aliases": ["Double Materiality", "이중 중요성", "이중중요성 평가"],
+      "standards_mapped": ["ESRS 1", "CSRD", "EFRAG"],
+      "document_count": 1
+    }
+  ],
+  "current_user": {
+    "name": "김대리",
+    "team": "ESG팀",
+    "company": "한화시스템"
+  }
+}
